@@ -1,0 +1,14 @@
+opencv-python
+numpy
+Pillow
+qrcode[pil]
+dxcam
+torch
+torchvision
+torchaudio
+ultralytics
+keyboard
+flask
+requests
+scipy
+matplotlib
